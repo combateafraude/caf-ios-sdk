@@ -12,9 +12,9 @@ platform :ios do
         sh "pod lib lint #{podspec} --allow-warnings"
     end
 
-    desc "Publish to Cocoapods"
+    desc "Publish to CAF specs repo (combateafraude/iOS)"
     lane :publish_to_cocoapods do
-        sh "pod trunk push #{podspec} --allow-warnings"
+        sh "pod repo push caf-specs #{podspec} --allow-warnings --sources=caf-specs,https://cdn.cocoapods.org/"
     end
 
 end

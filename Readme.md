@@ -61,6 +61,9 @@ Then, add the desired targets to your app:
 Add the following to your Podfile:
 
 ```ruby
+source 'https://github.com/combateafraude/iOS.git'
+source 'https://cdn.cocoapods.org/'
+
 # Full SDK
 pod 'CafSDKiOS'
 
