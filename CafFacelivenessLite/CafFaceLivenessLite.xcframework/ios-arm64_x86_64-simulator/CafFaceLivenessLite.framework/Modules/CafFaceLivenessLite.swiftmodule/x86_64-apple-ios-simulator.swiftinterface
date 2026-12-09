@@ -18,6 +18,7 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import iProov
+import os
 import ObjectiveC.runtime
 public enum CafEnvironment : Swift.Int {
   case dev
@@ -139,19 +140,34 @@ public struct CafFaceLivenessLiteResult {
   public init(signedResponse: Swift.String?)
   #endif
 }
+public enum CerttaCancelReason : Swift.String, Swift.CaseIterable {
+  case user
+  case appBackground
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias AllCases = [CafFaceLivenessLite.CerttaCancelReason]
+  public typealias RawValue = Swift.String
+  nonisolated public static var allCases: [CafFaceLivenessLite.CerttaCancelReason] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
+}
 public protocol CafFaceLivenessLiteDelegate : AnyObject {
   func didFinishWithSuccess(livenessResult: CafFaceLivenessLite.CafFaceLivenessLiteResult)
   #if compiler(>=5.3) && $NonescapableTypes
   func didFinishWithFailure(type: CafFaceLivenessLite.CafFailureType, description: Swift.String?, signedResponse: Swift.String?)
   #endif
-  func didFinishWithError(type: CafFaceLivenessLite.CafErrorType, description: Swift.String)
-  func cancelled()
+  func didFinishWithError(type: CafFaceLivenessLite.CerttaErrorType, description: Swift.String)
+  func cancelled(reason: CafFaceLivenessLite.CerttaCancelReason)
   func loading()
   func loaded()
 }
-@objc final public class CafFaceLivenessLiteSDK : ObjectiveC.NSObject {
+@objc @_inheritsConvenienceInitializers final public class CafFaceLivenessLiteSDK : ObjectiveC.NSObject {
   weak final public var delegate: (any CafFaceLivenessLite.CafFaceLivenessLiteDelegate)?
-  public init(enableSecurity: Swift.Bool = true)
+  @objc override dynamic public init()
   public static func getVersion() -> Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
   final public func setup(mobileToken iproovToken: Swift.String, personId: Swift.String, customLocalization: Swift.String? = nil, customLocalizationBundle: Foundation.Bundle? = nil, uiCustomization: CafFaceLivenessLite.CerttaUiCustomization? = nil, environment: CafFaceLivenessLite.CafEnvironment = .prod, loading: Swift.Bool = true)
@@ -168,6 +184,30 @@ public enum CafLogLevel : Swift.String {
   public init?(rawValue: Swift.String)
   #endif
   public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum CerttaErrorType : Swift.String, Swift.CaseIterable {
+  case cameraPermission
+  case network
+  case serverError
+  case invalidToken
+  case tooManyRequests
+  case invalidConfiguration
+  case security
+  case unsupportedDevice
+  case captureAlreadyActive
+  case userTimeout
+  case unexpectedError
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias AllCases = [CafFaceLivenessLite.CerttaErrorType]
+  public typealias RawValue = Swift.String
+  nonisolated public static var allCases: [CafFaceLivenessLite.CerttaErrorType] {
+    get
+  }
   public var rawValue: Swift.String {
     get
   }
@@ -241,6 +281,12 @@ extension CafFaceLivenessLite.CafErrorType : Swift.RawRepresentable {}
 extension CafFaceLivenessLite.CafFailureType : Swift.Equatable {}
 extension CafFaceLivenessLite.CafFailureType : Swift.Hashable {}
 extension CafFaceLivenessLite.CafFailureType : Swift.RawRepresentable {}
+extension CafFaceLivenessLite.CerttaCancelReason : Swift.Equatable {}
+extension CafFaceLivenessLite.CerttaCancelReason : Swift.Hashable {}
+extension CafFaceLivenessLite.CerttaCancelReason : Swift.RawRepresentable {}
 extension CafFaceLivenessLite.CafLogLevel : Swift.Equatable {}
 extension CafFaceLivenessLite.CafLogLevel : Swift.Hashable {}
 extension CafFaceLivenessLite.CafLogLevel : Swift.RawRepresentable {}
+extension CafFaceLivenessLite.CerttaErrorType : Swift.Equatable {}
+extension CafFaceLivenessLite.CerttaErrorType : Swift.Hashable {}
+extension CafFaceLivenessLite.CerttaErrorType : Swift.RawRepresentable {}

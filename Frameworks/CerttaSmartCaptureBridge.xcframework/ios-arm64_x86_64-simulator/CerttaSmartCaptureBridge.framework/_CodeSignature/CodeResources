@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		TIh+AX0noS8j7hiYSy7VTauoeIw=
+		aNyv/7zw97XyUDASkdyu/9+1B7E=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		DWb4Bz6FaBUpKqwSUOBbgL+1t7Q=
+		9YkwUYFAdAbGO0ZZWDzilmzgIoM=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		g+S7Y8WpnhqUCUkQGcu9jaxdpbs=
+		/PyPI7wVsyu8G5OCg+cTMwQxmVY=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		7Ra2BjzUxPK9BvPCBLZAHTUHeSQ=
+		yS0izNCVC9XC5MMcbjwdkU4HI+M=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		g+S7Y8WpnhqUCUkQGcu9jaxdpbs=
+		/PyPI7wVsyu8G5OCg+cTMwQxmVY=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		r1KKvPmzOlFxLYG5FcADd0xpOhs=
+		qDrE5gXBXGAG4RflJgtxIRR4OvM=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		DWb4Bz6FaBUpKqwSUOBbgL+1t7Q=
+		9YkwUYFAdAbGO0ZZWDzilmzgIoM=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ekqSAF/PaG9bkofbkVf+pGxnXbc=
+		0iFzY307XpFFQEfyv/mk2vvXen0=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		54714osbqm3o8z7YQM2q5OYHRvE=
+		qWIvrE/SzZ/UV4CMkJm7GFwr8Ro=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ekqSAF/PaG9bkofbkVf+pGxnXbc=
+		0iFzY307XpFFQEfyv/mk2vvXen0=
 		</data>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hcU0qEVRuljwxgQyE1zS3q62ZjI=
+		BJgAtSpYiaKbCyDts3MVh/fyD5s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hvfa/P289Ur/zqqA0QPF6hTus6ll7t6nLo4y8iKrfmI=
+			cPwvSEscgaV5y3jHZC4MIhxRQBAEbz7CotLmmEnxNGg=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+KuuTXbkxB4ti7zfL6BlyQOUm5Gyvva+wNOcn01bOz8=
+			lrfHOEdHGJQhV0p9f57030Iyc3/eExgkhiyqBBku7ok=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2/G0sCMs8lerOZCCuEGv64cQFtQINFSU/7EmtuG7qc4=
+			BIdHl9ofYDEAY/iz4+/I1f4A2NRQMwvT+ksjKyC2Q5c=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+KuuTXbkxB4ti7zfL6BlyQOUm5Gyvva+wNOcn01bOz8=
+			lrfHOEdHGJQhV0p9f57030Iyc3/eExgkhiyqBBku7ok=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KQUv9ixiTZzBfzn4W05wQvZDCTmum2wGdP3EMV/ta90=
+			lGyQDo+U4NEd7tdrSQTnSKq9EhY0CzBmsLKEroE5lXU=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hvfa/P289Ur/zqqA0QPF6hTus6ll7t6nLo4y8iKrfmI=
+			cPwvSEscgaV5y3jHZC4MIhxRQBAEbz7CotLmmEnxNGg=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RhGzP6yURxp/DJ9qQ5ti1RNW8UVxFtmagvT5Hde0KWA=
+			XFqWsm9HL/5gnsS1fIW2A9sEO1xoIsYhjHSfc8lrmzo=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j6IJ4Gg896AyWDw7N3EVAx13sClj6HueRvEdIiSpf70=
+			ZuxCkYp2QF8g5NKqPwfSdnFi38pa0AvwWGAZmhS9YLo=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RhGzP6yURxp/DJ9qQ5ti1RNW8UVxFtmagvT5Hde0KWA=
+			XFqWsm9HL/5gnsS1fIW2A9sEO1xoIsYhjHSfc8lrmzo=
 			</data>
 		</dict>
 		<key>Modules/CerttaSmartCaptureBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DpGgFidB+056yJUDpk7og/nYG9blJv4yOT1ccpa/x+E=
+			B67MhLnxhqy1hlkBskZUAK3O5ORs2hNPyJj0IHznNeA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

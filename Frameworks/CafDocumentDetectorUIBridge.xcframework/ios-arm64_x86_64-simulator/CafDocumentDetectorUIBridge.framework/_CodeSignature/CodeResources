@@ -10,15 +10,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xyO5gi2ymiBmhIpzxmMBMuth2FM=
+		+se7yqCLFLX2ApXyjJIUrfjOlH4=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		jo/vnK76IZWL+Aecqeld218GN4Q=
+		NgRfEEcJfqJlE8cljcMuCKfqVEo=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		fLseVebG6HmlnQxsDKaFiEFDYmI=
+		D6EyulPEXBLexWbYJHbMC9jH8nM=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fLseVebG6HmlnQxsDKaFiEFDYmI=
+		D6EyulPEXBLexWbYJHbMC9jH8nM=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/s8I0U4Wjg4gGcH5Z38stA4bUqY=
+		a/1kVwS3wrUR1oTrLpDgjG4Ugk8=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		jo/vnK76IZWL+Aecqeld218GN4Q=
+		NgRfEEcJfqJlE8cljcMuCKfqVEo=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		CJnnYWlmudh8gd+Lt2wHIBuGudU=
+		a8CHhmdJvTX0OnUcC3ylXAGue4I=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		CJnnYWlmudh8gd+Lt2wHIBuGudU=
+		a8CHhmdJvTX0OnUcC3ylXAGue4I=
 		</data>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		gd3IN3nNieT9EBxrvbEfxjGyUP4=
+		h2ImrOlo8lky9crS66FI7INnvSg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,14 +70,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z3JZgZsdP7F1axjjk6/+ibADXbUnrQH93y5+l1gPXrY=
+			fdzRvaAj/6+1EEVbG54A5nEi+JEu0fB5A9N+Rzo1baU=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IbMhuXoD6vRdS2zTNLCH3oySgme5RUDXEMltlGSieac=
+			JnQFOdG8xHmwZa62fWR5Kyw4mvLqWDTDMe0v4A1ioTQ=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -91,28 +91,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IbMhuXoD6vRdS2zTNLCH3oySgme5RUDXEMltlGSieac=
+			JnQFOdG8xHmwZa62fWR5Kyw4mvLqWDTDMe0v4A1ioTQ=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+tGY1FUhD7lIWV61a9q76k3FFRafoTGxZWjpDFcBxm8=
+			asktSIhPWmw1fIlfOMZvtdgGRU/UdZIBggZbmREBxGI=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z3JZgZsdP7F1axjjk6/+ibADXbUnrQH93y5+l1gPXrY=
+			fdzRvaAj/6+1EEVbG54A5nEi+JEu0fB5A9N+Rzo1baU=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oLxtn9a+1aSlmyLqijSTs/olQTz30Erh4Pc5de0SFrY=
+			hMrrEuV1UYiVopToBRxAx6Q5Axe3geCc5XpUAC4a3SA=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oLxtn9a+1aSlmyLqijSTs/olQTz30Erh4Pc5de0SFrY=
+			hMrrEuV1UYiVopToBRxAx6Q5Axe3geCc5XpUAC4a3SA=
 			</data>
 		</dict>
 		<key>Modules/CafDocumentDetectorUIBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q0NOoWynT/hHf4KU4XJboOAtM+tLxHFldN5g4APQv78=
+			uKsTu6BO+iCmAb9/i01khXIJSayadXQ+fJbMK6k64Jw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2OONhGl5DMOT8aXw09JKliOVJIY=
+		FmaIH+t/yUcmlJv5MH1D9ueQ/8k=
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ddlWk9frlKmkOjjOL4e2MI/A5hY=
+		udG41zQxDyuwJrCvqlML8byjN/k=
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Gkt68CaCr7Ph4qttLgLYLAiwcCM=
+		L3S1guspnP+DokYIqCxgp6nrluU=
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ztuwHzA4hBltaZwTkCHz7tguN/o=
+		F3Nr0Dy68nXHhErDLu7hFZ/jdVw=
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/FaceTec2DProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uCXovAwuExArVXZmvuviRP7Bfo4=
+		u629t/GzWLvnL/ydbZ68o61AGe8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -148,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ydy1VK56lIKG+4eMUQW82Y67Ep+k9XjZH6GRNE1Dv5w=
+			GAg6HYqLHdUvKU+4OnNVwsfto4uHvE8qNVGOcHTWE2U=
 			</data>
 		</dict>
 		<key>Modules/FaceTec2DProvider.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -176,14 +176,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8GAHayH4ziCeivqAsAzi6VnruHplJS2DLEDvHmX+k/s=
+			/7RAukyXtQcs0Yv/303o/ZX/5YLbGJi6oaXQ23zopRk=
 			</data>
 		</dict>
 		<key>Modules/FaceTec2DProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0+Xko7dF3YC8QjcsQREFWEY52oaypmT+y8cWKPTgRHw=
+			4fCalXLGuFGA38/u1WYKSLfpgCDdo3B4lTsFpydo3ao=
 			</data>
 		</dict>
 		<key>Modules/FaceTec2DProvider.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -211,7 +211,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M4gUxv1nOi54CosYz8t+aFZ/H+hvhNSZnfOyfO045R4=
+			TwSS2jAqBh/fVnEXRgYTbfvmeGervDUI3dY8g83khuQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
