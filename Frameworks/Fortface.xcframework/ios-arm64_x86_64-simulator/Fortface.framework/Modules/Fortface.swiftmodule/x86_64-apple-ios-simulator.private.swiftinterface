@@ -29,6 +29,7 @@ import SwiftUI
 import UIKit
 import UniformTypeIdentifiers
 import Vision
+import WebKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
@@ -42,6 +43,7 @@ public struct FortfaceException : Swift.Error {
   public static func start(isDebugMode: Swift.Bool) throws -> Swift.String
   public static func setDebugOverlay(_ enabled: Swift.Bool)
   public static func setIadIndexForDebug(_ index: Swift.Int)
+  public static func setHybridWebViewForDebug(_ enabled: Swift.Bool?)
   public static func getVersion() -> Swift.String
   public static func getIADVersion() -> Swift.String
   @available(*, deprecated, message: "Use 'setCustomization' com JSON. 'setCustomizer' será removida em uma versão futura.")

@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qZQB8IpjmxApSHlLKN3vqNcvcWE=
+		vPSIYOwMOou7aQEMx9+HgtulM9E=
 		</data>
 		<key>Modules/CafFingerprintProvider.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/CafFingerprintProvider.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bgu7LU+hGNY3YuU+7NuXLWu2z10=
+		SNt5SaVbLOa9lGElBikGV6lJ+58=
 		</data>
 		<key>Modules/CafFingerprintProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/CafFingerprintProvider.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		eGJCWClIwhyun/0bQghYiBCz/x0=
+		7AQqD71Q8yMBD9iM7f/uLp4lt0M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -98,7 +98,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3muPIB9eLyDJkmcUglM+PaIPgsPBYuGVz9h06pXKJtA=
+			E+B4EZx+9185kO4oygdCiZIOnVNUi7TBVBgTAQnCZRQ=
 			</data>
 		</dict>
 		<key>Modules/CafFingerprintProvider.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LYVTe8RXgNfGOTMmzxOq18ErWhLoCWcPNoLcHVUcnaE=
+			TsN0lIUW05LgA7iammAcbI7MaOHIL/JEyQpT0+oel1o=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

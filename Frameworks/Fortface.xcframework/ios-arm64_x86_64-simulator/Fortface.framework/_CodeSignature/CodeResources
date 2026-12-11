@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		gX9h2OfvzgyMuz6VmgKAR0gaR+U=
+		uj9rcz7Fxl6/GH1X59FBjWRJ9pM=
 		</data>
 		<key>CameraView.nib</key>
 		<data>
@@ -58,43 +58,43 @@
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Va6B8SZ0wcjbXKv0sR0W//8Lxyg=
+		DMo6uuq3iWo+a31fC/We49C6DJY=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zPU8as2GS06UwlgkCyNqLl8Ulcc=
+		wVEAlgM3lpKQzy7DQGT/dmd6aWg=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		JHtby8Ns8IWlBiy2fGnmnrJVhJ8=
+		ks5NWi911Va2pTWDAvc6z0wZ1sE=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zPU8as2GS06UwlgkCyNqLl8Ulcc=
+		wVEAlgM3lpKQzy7DQGT/dmd6aWg=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SvwZ0kqqDYkmGYVuC5eKomlmnZQ=
+		HHZYBgKgDyHgeArh3gUlvZ+dvcY=
 		</data>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Va6B8SZ0wcjbXKv0sR0W//8Lxyg=
+		DMo6uuq3iWo+a31fC/We49C6DJY=
 		</data>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		SPx3mujogZAYB0Xt4pA6jQetU6I=
+		K6sfqIxFFbX0VH7YSF5mBFt2ToM=
 		</data>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		m3Njmev31ypi6TqoMceiq2C8VKI=
+		XTg9JWI/Uy3x6OV/Gjr/sFvzAY8=
 		</data>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		SPx3mujogZAYB0Xt4pA6jQetU6I=
+		K6sfqIxFFbX0VH7YSF5mBFt2ToM=
 		</data>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		fu2FsIJytd0dU9HtzIgphQHwSso=
+		zcpZP9E3RboTmRIT/fSkL3iSNDM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -119,7 +119,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qqAwDRXuDb7qSWvOlwROrScU5FSNArpx67cRytJqSf0=
+			XGZjOgvzycSRzKSIL/0aVzwjR3Gat5ZbNiQwlqUTghg=
 			</data>
 		</dict>
 		<key>CameraView.nib</key>
@@ -203,70 +203,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EKGcfs+GSAOMbeawaj5krkFhfi2EYHEck2GZhVztVkk=
+			zKeciw1jcwRLW7JkKa4SsB03GKRmb9mFMzaaCqMDKto=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ObM2MJsoCT2xYvJ79OOFGni4SklObiKsJaxJmVUBKJw=
+			BewEBpIRXFZSeDEuVmjf2kFIF8HvarZ6StGsjbQChrQ=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kg5jzRYzzpORCr1ws2+EGqUBTBAZb0US2FssL+QlT+g=
+			Ewbaoq4UUveee2FO0NvWwOq0MPAHEeWlCmlYFcziJUg=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ObM2MJsoCT2xYvJ79OOFGni4SklObiKsJaxJmVUBKJw=
+			BewEBpIRXFZSeDEuVmjf2kFIF8HvarZ6StGsjbQChrQ=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gqs/XErJEUUm1sEgisOKcM2miBM+XOFHDp+8yYjWObw=
+			2bReHdA0M4jgu8LgDBkGhNd9ugucw7M3R7ozC1ACU0s=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EKGcfs+GSAOMbeawaj5krkFhfi2EYHEck2GZhVztVkk=
+			zKeciw1jcwRLW7JkKa4SsB03GKRmb9mFMzaaCqMDKto=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QDtu9pbIhZ3gkxYF8d2nk73FD+XHf3pJtA4FAmltAq4=
+			gWLeHFPYwd//XNXohhViJkhvG5IErq6/YZ9oE3pvloY=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T2XZKEsbBE0z1Rxqg9uV45BF7beFGtezOH4BOD5MEKw=
+			fgcGbXUvRZrvMYp3RHMwBapCeeJH1ecrCiIaN2WNs4M=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QDtu9pbIhZ3gkxYF8d2nk73FD+XHf3pJtA4FAmltAq4=
+			gWLeHFPYwd//XNXohhViJkhvG5IErq6/YZ9oE3pvloY=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HLafHTufvQEjJ8k3YPqoGDlPtTMCO4PKo5mrWWVeUKI=
+			VpXP8C94D+IgHJC8rpMguqg/MzVnmmKo+XZ7/cTmVUs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ey9MZBej7kQ1v0qF2h6Wnk0E7Lc=
+		foDcTYGx1yWspM9H6zvQj3uL2tM=
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		BiIfIyomdWeT7TBMXQUe3GokL/c=
+		L7zYLV+DoFTH8iFiB2BEGwSS6vc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -160,7 +160,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l4FTH18ONr/CUbfGImgPGI2/+TfmHwc9K4paZCidbi8=
+			3ibdaYCb1CYDeiEEFROGRU3RdZ8aJ+c2N+DT+mEVEFY=
 			</data>
 		</dict>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -195,7 +195,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			suEVmLYqq5KXHGsvGo43snZVW5mLZfV+wRi+zutHQeA=
+			DdY40l2U50vyDfobeqDmDpSgRhpvm4aYWuKGsva1OyE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
