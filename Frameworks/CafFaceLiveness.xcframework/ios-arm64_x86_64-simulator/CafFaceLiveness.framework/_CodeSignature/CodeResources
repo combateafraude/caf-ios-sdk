@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		K/l09O2EENTPhdyIwysyDZbxZkQ=
+		SSQXKdQ01MGYlrWL+jxhOxlg81c=
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		foDcTYGx1yWspM9H6zvQj3uL2tM=
+		hKViHc3h7StWepYhlDVWGXOg+YQ=
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		r+yi0X4dEMMFUU9LN8hulirMHLk=
+		zCnSIOJFFLMQ5RWWLHHIS0moWgM=
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		L7zYLV+DoFTH8iFiB2BEGwSS6vc=
+		OHRlAyggQpBorvjVvnHcLqiN6gY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -132,7 +132,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C9e27jDPuEuiRDyD+AMgjd5Qz8RYcIED86vv/c2YpBk=
+			oX74H7IV5fJjFI/m2u3O0ISRZNfhuJ5tdDUO3xOB03w=
 			</data>
 		</dict>
 		<key>Modules/CafFaceLiveness.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -160,14 +160,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3ibdaYCb1CYDeiEEFROGRU3RdZ8aJ+c2N+DT+mEVEFY=
+			VP6rthpgCfjgIPzzuhShM/rf9xaL5Xn1ViecvsFP61M=
 			</data>
 		</dict>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WU2xaf0p5oFNJC3klwlAjoT36sKb5Loqo8fSefocf9A=
+			LHAek0GwMXfAdWeMso9F9LKPSpxVwK61+A9l+/f9jqk=
 			</data>
 		</dict>
 		<key>Modules/CafFaceLiveness.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -195,7 +195,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DdY40l2U50vyDfobeqDmDpSgRhpvm4aYWuKGsva1OyE=
+			SNCqQQ5rY2h+Wt3u4DUGODcW6kFOhOnGmbkdTcK3CqM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

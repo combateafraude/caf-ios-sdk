@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/CafSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		hFMw6TsxJQEeBJb4QX9mHmRQmwg=
+		DbYoggC1q91uSMsR2KpGGVSAzKA=
 		</data>
 		<key>Modules/CafSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/CafSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NzxQ1erWhk9JxLamYHhnVgNkZOY=
+		CU5gnR97qqmVQZTSdoX3kZ//C3U=
 		</data>
 		<key>Modules/CafSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		IIUsddzJ1qCKCZ71Q4ZpmGjiz3g=
+		HIdA6KoDiCC/YqDI90OKapytP/I=
 		</data>
 		<key>Modules/CafSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/CafSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vs9ObYOctrx6iIQDSCC6Yf2CobA=
+		IQnh+3T6bjjemIki5TmHSSz5M7o=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -125,7 +125,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DUBJiBdhh0ujEgtHinVyihIpV6JLxCOig4s+5SoOTZI=
+			vsd1Vb0MYxtT7paFrCzj1hgWCUvh0NBbtfLPFYKX0Fk=
 			</data>
 		</dict>
 		<key>Modules/CafSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -153,14 +153,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HpOoJPC7IlRoA1HqD/hkD0PPCiFfLZJcIPSYn/3u/nI=
+			qWoq0UrM9vR0WCgIefuONPYwJxjfkZIRFUicHRfwQI4=
 			</data>
 		</dict>
 		<key>Modules/CafSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1/Ownr87bHuVc2wNRU5GeENP7HJwQLgK2fWKe2nzit4=
+			sZUYPKE6tbGGRvGdzTN90C1d0IVKgQUiuTXIwpw9r4I=
 			</data>
 		</dict>
 		<key>Modules/CafSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -188,7 +188,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p3uw5J1CmVpeJzrukTD9vDkbP7Ox/FaK3q7ZzwjDpzw=
+			c1hJiyI2I6J3lLxETD3yNjlg1F4t9N5vuJNN+TEk74o=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
